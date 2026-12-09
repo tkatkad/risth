@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+
+# Ganti atau regenerasi melalui menu SEO & Sitemap di Editor Room
+Sitemap: /sitemap.xml

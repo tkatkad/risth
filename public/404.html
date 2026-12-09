@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Mengalihkan... | Mind Log</title>
+    <script>
+      // Fallback SPA routing untuk GitHub Pages agar URL bersih /note/slug tetap terbuka
+      (function () {
+        var path = window.location.pathname + window.location.search + window.location.hash;
+        var base = '/';
+        // Deteksi project site GitHub Pages (/nama-repo/...)
+        var segments = window.location.pathname.split('/').filter(Boolean);
+        var appRoutes = ['note', 'tags', 'guide', 'seo', 'about', 'privacy', 'terms', 'disclaimer', 'contact', 'admin'];
+        if (window.location.hostname.endsWith('github.io') && segments.length > 0 && appRoutes.indexOf(segments[0]) === -1) {
+          base = '/' + segments[0] + '/';
+        }
+        window.location.replace(base + '?p=' + encodeURIComponent(path));
+      })();
+    </script>
+  </head>
+  <body>
+    <p>Mengalihkan ke Mind Log...</p>
+  </body>
+</html>

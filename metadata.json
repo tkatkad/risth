@@ -1,0 +1,8 @@
+{
+  "name": "DevLog Vault",
+  "description": "Sistem catatan developer personal & publik dengan partial client-side encryption (AES-GCM), penyimpanan ganda (GitHub Repo & Cloudflare D1), Auto-SEO JSON-LD, dan Smart Paste editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

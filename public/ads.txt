@@ -1,0 +1,4 @@
+# File ads.txt untuk verifikasi kepemilikan inventaris iklan (Google AdSense)
+# Ganti pub-0000000000000000 dengan Publisher ID Anda atau generate otomatis dari Editor Room -> AdSense & Legal
+# Format resmi IAB Tech Lab:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

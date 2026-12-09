@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="id" data-palette="professional">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mind Log – Catatan Developer Terenkripsi &amp; Ramah SEO</title>
+    <meta
+      name="description"
+      content="Sistem catatan developer &amp; ruang pikir terstruktur dengan partial client-side encryption (AES-GCM), dukungan GitHub Repo atau Cloudflare D1, Auto-SEO JSON-LD, dan Smart Paste."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Mind Log" />
+    <meta property="og:title" content="Mind Log – Catatan Developer Terenkripsi &amp; Ramah SEO" />
+    <meta
+      property="og:description"
+      content="Sistem catatan developer &amp; ruang pikir terstruktur dengan partial client-side encryption (AES-GCM), dukungan GitHub Repo atau Cloudflare D1, Auto-SEO JSON-LD, dan Smart Paste."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mind Log – Catatan Developer Terenkripsi &amp; Ramah SEO" />
+    <meta
+      name="twitter:description"
+      content="Sistem catatan developer &amp; ruang pikir terstruktur dengan partial client-side encryption (AES-GCM), dukungan GitHub Repo atau Cloudflare D1, Auto-SEO JSON-LD, dan Smart Paste."
+    />
+    <link rel="canonical" href="" />
+    <script id="devlog-jsonld" type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "Mind Log",
+            "description": "Sistem catatan developer & ruang pikir terstruktur dengan partial client-side encryption (AES-GCM), dukungan GitHub Repo atau Cloudflare D1, Auto-SEO JSON-LD, dan Smart Paste.",
+            "url": "/",
+            "inLanguage": "id-ID",
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": "/?q={search_term_string}",
+              "query-input": "required name=search_term_string"
+            }
+          },
+          {
+            "@type": "Blog",
+            "name": "Mind Log – Catatan Developer Terenkripsi & Ramah SEO",
+            "url": "/",
+            "inLanguage": "id-ID"
+          },
+          {
+            "@type": "ItemList",
+            "name": "Daftar URL Publik Beranda",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Beranda", "url": "/" },
+              { "@type": "ListItem", "position": 2, "name": "Arsip Tag", "url": "/tags" },
+              { "@type": "ListItem", "position": 3, "name": "Tentang Kami", "url": "/about" },
+              { "@type": "ListItem", "position": 4, "name": "Kebijakan Privasi", "url": "/privacy" },
+              { "@type": "ListItem", "position": 5, "name": "Syarat & Ketentuan", "url": "/terms" },
+              { "@type": "ListItem", "position": 6, "name": "Disclaimer", "url": "/disclaimer" },
+              { "@type": "ListItem", "position": 7, "name": "Kontak", "url": "/contact" },
+              { "@type": "ListItem", "position": 8, "name": "Panduan Deploy", "url": "/guide" },
+              { "@type": "ListItem", "position": 9, "name": "Sitemap & JSON-LD", "url": "/seo" }
+            ]
+          }
+        ]
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="/config.js"></script>
+    <script>
+      (function () {
+        try {
+          var cfg = window.DEVLOG_CONFIG || {};
+          var overrideRaw = localStorage.getItem('devlog_runtime_config_override');
+          var override = overrideRaw ? JSON.parse(overrideRaw) : {};
+          var defaultBgMode =
+            (override.site && override.site.paletteMode) ||
+            (cfg.site && cfg.site.paletteMode) ||
+            'light';
+          var savedTheme = localStorage.getItem('devlog_theme');
+          var activeBgMode = savedTheme === 'dark' || savedTheme === 'light' ? savedTheme : defaultBgMode;
+
+          if (activeBgMode === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+
+          var palette =
+            (override.site && override.site.palette) ||
+            (cfg.site && cfg.site.palette) ||
+            localStorage.getItem('devlog_palette') ||
+            'professional';
+          document.documentElement.setAttribute('data-palette', palette);
+
+          var rawLang = String(
+            (override.site && override.site.language) ||
+              (cfg.site && cfg.site.language) ||
+              'id-ID'
+          ).toLowerCase();
+          document.documentElement.lang = rawLang.indexOf('en') === 0 ? 'en' : 'id';
+
+          var savedFontScale = Number(localStorage.getItem('devlog_font_scale'));
+          if (
+            savedFontScale === 100 ||
+            savedFontScale === 115 ||
+            savedFontScale === 130 ||
+            savedFontScale === 145
+          ) {
+            document.documentElement.style.fontSize = savedFontScale + '%';
+          }
+
+          var params = new URLSearchParams(window.location.search);
+          var redirectPath = params.get('p');
+          if (redirectPath) {
+            window.history.replaceState(null, '', redirectPath);
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
